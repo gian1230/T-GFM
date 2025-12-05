@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 8px 15px;
+    margin-bottom: 25px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 10px;
+    font-size: 18px;
+    cursor: pointer; /* indica que se puede clicar */
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* Estilo al hacer clic (completada) */
+.completed {
+    text-decoration: line-through; /* subrayado */
+    color: #555;
+}
+
+/* Colores por prioridad */
+li[data-prioridad="alta"] {
+    background-color: #ffcccc; /* rojo claro */
+}
+
+li[data-prioridad="media"] {
+    background-color: #ffe0b3; /* naranja claro */
+}
+
+li[data-prioridad="baja"] {
+    background-color: #ccffcc; /* verde claro */
+}
